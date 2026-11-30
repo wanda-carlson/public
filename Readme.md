@@ -23,3 +23,7 @@ const members = await githubApi.getOrganizationMembers({
   installationId: 123456
 });
 
+
+## Lab check
+
+This change was made by the Claude background agent in the Lit Factory VM lab.
